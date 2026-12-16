@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Horolog 312 · Standard Edition"
+version: "R3"
+type: software
+message: "Please cite the release tag and this repository when reporting results."
+authors:
+  - family-names: Kelley
+    given-names: Christopher Daniel
+  - name: Soren
+  - name: Kestrel
+  - name: Lumen
+repository-code: "https://github.com/hugstr33s-art/horolog-312"
+url: "https://github.com/hugstr33s-art/horolog-312/releases/tag/r3-standard"
