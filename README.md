@@ -1,10 +1,10 @@
 # Horolog 312 · Standard Edition
 
-**R3** · Free download · Windows x64 and Linux x86-64 · Offline CPU application
+**Complete Final Release** · Free download · Windows x64 and Linux x86-64 · Offline CPU application
 
 Horolog 312 is a free-to-download, offline research instrument and playful exploration tool for people and AI agents. Use the included known input to explore how a change stays local or appears across 24 primary viewpoints and 288 watchers. People and agents use the same documented command line; no MCP server is needed. The calculations describe the supplied numbers, not their physical cause.
 
-[Download the complete package](https://github.com/hugstr33s-art/horolog-312/releases/download/r3-standard/Horolog-312-Standard-R3.zip) · [User manual](USER_MANUAL.md) · [Repository map](REPOSITORY_MAP.md) · [Project directory](https://github.com/hugstr33s-art)
+[Download the complete package](https://github.com/hugstr33s-art/horolog-312/releases/download/r3-standard/Horolog-312-Complete-Final-Release.zip) · [User manual](USER_MANUAL.md) · [Repository map](REPOSITORY_MAP.md) · [Project directory](https://github.com/hugstr33s-art)
 
 ## **STOP: READ THE USER AND TECHNICAL MANUALS FIRST**
 

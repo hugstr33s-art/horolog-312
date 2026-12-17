@@ -2,7 +2,7 @@
 
 > **STOP: READ THE USER AND TECHNICAL MANUALS COMPLETELY. THIS MATHEMATICAL MACHINE IS PRECISE: YOU MAY BE WRONG BEFORE IT IS WRONG.** Read this manual completely before reporting a problem or claiming that the instrument or native runtime is broken. Also read [README.md](README.md) and [REPOSITORY_MAP.md](REPOSITORY_MAP.md), run every preflight check, and distinguish a known-input control from an unrelated measurement.
 
-## Standard Edition R3
+## Complete Final Release
 
 **A first experiment** · Follow a controlled change from a primary observation into the full field. The supplied demonstration includes a polarity inversion. It gives you a way to check what a reading means before interpreting unfamiliar data.
 
