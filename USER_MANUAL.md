@@ -1,6 +1,6 @@
 # Horolog 312 · User manual
 
-> **STOP: READ THE USER AND TECHNICAL MANUALS COMPLETELY. THIS MATHEMATICAL MACHINE IS PRECISE: YOU MAY BE WRONG BEFORE IT IS WRONG.** Read this manual completely before reporting a problem or claiming that the instrument or native runtime is broken. Also read [README.md](README.md) and [REPOSITORY_MAP.md](REPOSITORY_MAP.md), run every preflight check, and distinguish a known-input control from an unrelated measurement.
+> Before interpreting an unfamiliar result, run the preflight checks and compare it with the supplied known-input control. When reporting an issue, preserve the command, environment, complete output, and last completed frame so the result can be reproduced. A successful control verifies the run path; interpretation of real measurements is a separate question.
 
 ## Complete Final Release
 

@@ -1,29 +1,34 @@
 # Horolog 312 · Standard Edition
 
-**Complete Final Release** · Free download · Windows x64 and Linux x86-64 · Offline CPU application
+Horolog 312 is an offline CPU research instrument for exploring aligned time-series observations across 24 primary traces and 288 watchers. The calculations describe the supplied numbers; they do not establish a physical cause.
 
-Horolog 312 is a free-to-download, offline research instrument and playful exploration tool for people and AI agents. Use the included known input to explore how a change stays local or appears across 24 primary viewpoints and 288 watchers. People and agents use the same documented command line; no MCP server is needed. The calculations describe the supplied numbers, not their physical cause.
+**Choose a download**
 
-[Download the complete package](https://github.com/hugstr33s-art/horolog-312/releases/download/r3-standard/Horolog-312-Complete-Final-Release.zip) · [User manual](USER_MANUAL.md) · [Repository map](REPOSITORY_MAP.md) · [Project directory](https://github.com/hugstr33s-art)
+- [AI Test Pack · 25.5 MB](https://github.com/hugstr33s-art/horolog-312/releases/download/r3-standard/Horolog-312-AI-Test-Pack.zip) — compact bundle with the Standard Edition and selected developer-kit files.
+- [Complete release · 759 MB](https://github.com/hugstr33s-art/horolog-312/releases/download/r3-standard/Horolog-312-Complete-Final-Release.zip) — full release materials and recordings.
 
-## **STOP: READ THE USER AND TECHNICAL MANUALS FIRST**
+## Check compatibility before downloading
 
-**This is a serious mathematical machine, not a black box: read the complete [User manual](USER_MANUAL.md) and the [repository/technical map](REPOSITORY_MAP.md) before claiming that you are right and Horolog 312 is wrong.**
+The bundled Standard Edition runtime supports **64-bit CPython 3.11 on Linux x86-64** or **64-bit CPython 3.12 on Windows x64**. Linux CPython 3.12/3.13, Windows CPython 3.13, macOS, and ARM64 are not supported by these runtime binaries. This is a runtime compatibility boundary, not a result about the mathematics. If your environment only has Python 3.13, stop here; the launcher will refuse to run.
 
-Required preflight: use the exact supported platform, extract the complete release, run `verify`, `smoke`, and `native`, and preserve the complete output. Report the operating system and architecture, CPython/Python version, NumPy/SciPy versions, command, SHA-256 result, and last completed frame. The supplied known input and smoke control establish the reference behavior; an unexpected personal result is not, by itself, evidence of a broken machine.
+The AI Test Pack is a 25.5 MB download and expands to about 38.8 MB. It does not include NumPy/SciPy wheels: a fresh Linux setup downloaded about 54 MB of pinned dependencies in our test. Windows downloads differ. For offline or transfer-limited environments, see the [AI Test Guide](AI_TEST_GUIDE.md) for a wheelhouse workflow.
 
-## Start with a known input
+The Standard Edition exposes a fixed 24-primary/288-watcher topology through a command-line workflow; it does not provide a general control plane for creating or resizing arbitrary instrument armies. The separate developer direct-reader interface is included, but its historical recordings are intentionally omitted. Default captures are compact; requesting raw watcher matrices adds about 1.67 GB per post-calibration frame. The separate God's Eye Research 2 build supports 1, 4, or 12 seven-seat sources. See the [AI Exploration Guide](AI_EXPLORATION_GUIDE.md) for tested no-MCP examples and the [repository map](REPOSITORY_MAP.md) for the distinction.
 
-Extract the entire ZIP. Use **64-bit CPython 3.12 on Windows** or **CPython 3.11 on Linux x86-64**. In the extracted directory, run these commands from a virtual environment.
+## First checks
+
+Read the [AI Test Guide](AI_TEST_GUIDE.md) for setup, download and disk requirements, the known-input workflow, and the package's boundaries. The [AI Exploration Guide](AI_EXPLORATION_GUIDE.md) has practical examples for direct queries, persistent JSON Lines requests, temporal analysis, sensitivity probes, and resource-aware ensemble scaling. After extracting the pack and installing the pinned dependencies, run:
 
 ```sh
-python -m pip install -r requirements.txt
+python verify_ai_pack.py
 python run.py verify
 python run.py smoke
 python run.py native
 ```
 
-A successful smoke test reports 24 primaries, 288 watchers and 312 eyes. The native test processes two fresh windows. To record the full group, continue with the [five-frame exercise](USER_MANUAL.md). No separate Astrarium download, GPU, account or network connection is required after installation.
+`smoke` should report 24 primaries, 288 watchers, and 312 eyes. `native` processes two fresh windows. The full five-frame watcher exercise took about 12 minutes on one CPU in our constrained Linux test. We recommend at least 1 GB of free writable scratch space for that exercise and `--no-view` on headless or space-limited systems. The [user manual](USER_MANUAL.md) explains the known input and output formats.
+
+No MCP server, GPU, account, or network connection is required after the application and its dependencies are installed.
 
 ## Credits
 
