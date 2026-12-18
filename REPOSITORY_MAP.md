@@ -11,7 +11,7 @@ This repository contains the Standard Edition launcher, its two bundled native r
 - `verify_ai_pack.py` — portable verifier for the AI pack's per-file manifest.
 - `requirements.txt` — pinned NumPy and SciPy versions, selected by platform.
 - `runtime/linux.bin`, `runtime/windows.bin` — compiled platform-specific runtime archives. These are not the application's Python source.
-- `SHA256.txt` — hashes for the repository's original files; it does not cover every extra file in the AI Test Pack.
+- `SHA256.txt` — hashes for the core repository files listed in that manifest; it does not cover every extra file in the AI Test Pack.
 - `AI_TEST_PACK_SHA256.txt` — hashes for the AI package files other than the manifest itself.
 - `NOTICE.txt`, `CITATION.cff` — component notices and citation metadata.
 
