@@ -6,6 +6,7 @@ This repository contains the Standard Edition launcher, its two bundled native r
 
 - `README.md` — download choices, compatibility limits, and first checks.
 - `AI_TEST_GUIDE.md` — setup, offline dependency installation, known-input workflow, and resource boundaries for AI users.
+- `AI_EXPLORATION_GUIDE.md` — tested no-MCP workflows for direct queries, persistent JSON Lines sessions, temporal analysis, sensitivity probes, and the 1/4/12-source ensemble.
 - `USER_MANUAL.md` — supported inputs, commands, outputs, and interpretation guidance.
 - `run.py` — platform/version checks, runtime SHA-256 verification, and command-line launcher.
 - `verify_ai_pack.py` — portable verifier for the AI pack's per-file manifest.
@@ -28,7 +29,7 @@ The source repository also contains `tools/repack_ai_test_pack.py`, a maintainer
 - `developer_kit/START HERE - Linux.md`, `developer_kit/horolog_tool/README.md` — developer-kit setup and direct-reader guidance.
 - `developer_kit/cpu_reader/`, `developer_kit/tuning/`, and `developer_kit/experiments/` — supporting developer material.
 
-The developer-kit capture workflow has materially different storage requirements from the root Standard Edition workflow. Check its own documentation before creating a recording.
+The direct reader defaults to compact captures. Its optional raw watcher matrices add about 1.67 GB per post-calibration frame. The God's Eye ensemble is a separate stateful API with exactly 1, 4, or 12 seven-seat sources; neither interface changes the root Standard Edition's fixed topology. See `AI_EXPLORATION_GUIDE.md` for working examples and limitations.
 
 ## Limits of this map
 

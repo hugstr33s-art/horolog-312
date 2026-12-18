@@ -108,9 +108,9 @@ python run.py view --input trial-primary/joint
 ## What this pack does and does not provide
 
 - The root `run.py` interface runs the fixed Standard Edition topology (24 primary traces and 288 watchers). It is not a generic API for creating or resizing arbitrary instrument armies.
-- The developer direct-reader interface is separate from the root CLI and does not require MCP. Historical run recordings are intentionally omitted from this compact ZIP; create a recording before querying it.
-- The developer-kit capture path has different setup and storage needs. Its documentation estimates about 1.67 GB of watcher-matrix payload per post-calibration live frame. Do not use that path on a disk-limited machine without planning storage first.
+- The developer direct-reader interface is separate from the root CLI and does not require MCP. Historical run recordings are intentionally omitted from this compact ZIP; create a recording before querying it. Default capture is compact; `--raw` adds about 1.67 GB per post-calibration frame.
+- The included God's Eye Research 2 build has an `Ensemble` API for exactly 1, 4, or 12 synchronized seven-seat sources. It is a distinct research build, not an arbitrary-size army of full Standard Edition instruments.
 - The root runtime is compiled. This pack does not include source that would let an agent rebuild its native runtime for Python 3.13.
-- Saved outputs can be read again with `view`, `inspect`, `replay`, and `read` as documented, but the root CLI is not a persistent interactive session or a timeline-branching API.
+- The root CLI can revisit saved output with `view`, `inspect`, `replay`, and `read`; the developer reader adds persistent JSON Lines queries, and the God's Eye `Ensemble` object keeps sequential state in process. See the [AI Exploration Guide](AI_EXPLORATION_GUIDE.md) for examples and the exact boundary of each route.
 
-For commands, array layouts, output fields, and troubleshooting, see `USER_MANUAL.md` and `REPOSITORY_MAP.md`. Keep synthetic test data in prompts and reports; do not share private measurements or outputs without checking them first.
+For Standard Edition commands, array layouts, output fields, and troubleshooting, see `USER_MANUAL.md` and `REPOSITORY_MAP.md`. Keep synthetic test data in prompts and reports; do not share private measurements or outputs without checking them first.

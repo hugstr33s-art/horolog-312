@@ -13,6 +13,7 @@ PACKAGE_ROOT = "Horolog-312-AI-Test-Pack/"
 REPLACED_FILES = (
     "README.md",
     "AI_TEST_GUIDE.md",
+    "AI_EXPLORATION_GUIDE.md",
     "REPOSITORY_MAP.md",
     "USER_MANUAL.md",
     "SHA256.txt",

@@ -13,11 +13,11 @@ The bundled Standard Edition runtime supports **64-bit CPython 3.11 on Linux x86
 
 The AI Test Pack is a 25.5 MB download and expands to about 38.8 MB. It does not include NumPy/SciPy wheels: a fresh Linux setup downloaded about 54 MB of pinned dependencies in our test. Windows downloads differ. For offline or transfer-limited environments, see the [AI Test Guide](AI_TEST_GUIDE.md) for a wheelhouse workflow.
 
-The Standard Edition exposes a fixed 24-primary/288-watcher topology through a command-line workflow; it does not provide a general control plane for creating or resizing arbitrary instrument armies. The separate developer direct-reader interface is included, but its historical recordings are intentionally omitted and its capture workflow has substantial storage requirements. See the [repository map](REPOSITORY_MAP.md) for the distinction.
+The Standard Edition exposes a fixed 24-primary/288-watcher topology through a command-line workflow; it does not provide a general control plane for creating or resizing arbitrary instrument armies. The separate developer direct-reader interface is included, but its historical recordings are intentionally omitted. Default captures are compact; requesting raw watcher matrices adds about 1.67 GB per post-calibration frame. The separate God's Eye Research 2 build supports 1, 4, or 12 seven-seat sources. See the [AI Exploration Guide](AI_EXPLORATION_GUIDE.md) for tested no-MCP examples and the [repository map](REPOSITORY_MAP.md) for the distinction.
 
 ## First checks
 
-Read the [AI Test Guide](AI_TEST_GUIDE.md) for setup, download and disk requirements, the known-input workflow, and the package's boundaries. After extracting the pack and installing the pinned dependencies, run:
+Read the [AI Test Guide](AI_TEST_GUIDE.md) for setup, download and disk requirements, the known-input workflow, and the package's boundaries. The [AI Exploration Guide](AI_EXPLORATION_GUIDE.md) has practical examples for direct queries, persistent JSON Lines requests, temporal analysis, sensitivity probes, and resource-aware ensemble scaling. After extracting the pack and installing the pinned dependencies, run:
 
 ```sh
 python verify_ai_pack.py
